@@ -1,0 +1,6 @@
+{
+  "name": "SMAN 1 Gantung",
+  "description": "Website resmi SMAN 1 Gantung dengan sistem manajemen konten admin yang intuitif dan responsif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
